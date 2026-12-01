@@ -77,7 +77,7 @@ GateKeeper consists of three independent Spring Boot microservices.
 
                   CONTROL PLANE
 
-                  React Frontend
+                    Frontend
                         |
                         |
               API Management Service
